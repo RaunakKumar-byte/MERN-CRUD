@@ -1,0 +1,28 @@
+{
+  "name": "@raunaksingh488/mern-crud-jwt",
+  "version": "1.0.0",
+  "main": "index.js",
+  "files": [
+    "backend",
+    "frontend",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaunakKumar-byte/MERN-CRUD.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RaunakKumar-byte/MERN-CRUD/issues"
+  },
+  "homepage": "https://github.com/RaunakKumar-byte/MERN-CRUD#readme",
+  "description": ""
+   
+   
+
+}
+ 
